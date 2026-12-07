@@ -17,6 +17,53 @@ export interface ProjectDetail {
 
 const projectData: ProjectDetail[] = [
   {
+    id: "pact",
+    name: "PACT: Protocols for Agent Coordination in Trading",
+    category: "Multi-Agent AI / Research",
+    tools: "Python, Claude API, Multi-Agent Systems, Backtesting",
+    image: `${import.meta.env.BASE_URL}images/projects/pact.svg`,
+    github: "https://github.com/Prattkk/PACT",
+    tags: ["Under review at PAKDD 2027", "Multi-Agent AI", "Claude API", "Python", "Backtesting"],
+    businessProblem:
+      "Teams of LLM trading agents need a way to coordinate. PACT studies which coordination protocols work for multi-agent LLM trading.",
+    whatIDid: [
+      "First author of PACT, a study of coordination protocols for teams of LLM trading agents",
+      "Built multi-agent LLM trading experiments in Python using the Claude API",
+      "Evaluated coordination protocols through backtesting",
+    ],
+    toolsAndTech: "Python · Claude API · Multi-Agent Systems · Backtesting",
+    keyInsights: [
+      "Paper under review at PAKDD 2027",
+      "Code and experiments available on GitHub",
+    ],
+    outcome:
+      "First-author study of coordination protocols for teams of LLM trading agents. Under review at PAKDD 2027.",
+  },
+  {
+    id: "13f-positioning-agent",
+    name: "Institutional Positioning Agent: SEC 13F Analysis System",
+    category: "Financial Data / LLM Agents",
+    tools: "Python, SEC EDGAR, OpenFIGI, SQLite, FastAPI, React",
+    image: `${import.meta.env.BASE_URL}images/projects/13f-positioning-agent.svg`,
+    github: "https://github.com/Prattkk/13f-positioning-agent",
+    tags: ["SEC 13F", "EDGAR", "OpenFIGI", "FastAPI", "React"],
+    businessProblem:
+      "SEC 13F filings show institutional positions, but raw filings identify holdings by CUSIP and must be analyzed point-in-time to stay correct.",
+    whatIDid: [
+      "Built an SEC 13F pipeline with EDGAR ingestion",
+      "Resolved CUSIPs to tickers with OpenFIGI",
+      "Built a 36-check evaluation harness for point-in-time correctness",
+      "Stored data in SQLite and served it through a FastAPI backend with a React frontend",
+    ],
+    toolsAndTech: "Python · SEC EDGAR · OpenFIGI · SQLite · FastAPI · React",
+    keyInsights: [
+      "Point-in-time correctness is enforced by a 36-check evaluation harness",
+      "OpenFIGI CUSIP-to-ticker resolution turns raw filings into analyzable positions",
+    ],
+    outcome:
+      "SEC 13F pipeline with EDGAR ingestion, OpenFIGI CUSIP-to-ticker resolution, and a 36-check evaluation harness for point-in-time correctness.",
+  },
+  {
     id: "magelli-scout",
     name: "Magelli Scout",
     category: "Agentic AI / GenAI",
@@ -42,34 +89,6 @@ const projectData: ProjectDetail[] = [
     ],
     outcome:
       "🥇 1st Place — Business Technology Track, Gies AI for Impact Challenge Buildathon 2026. Production multi-agent AI hiring tool built and deployed in 24 hours.",
-  },
-  {
-    id: "second-opinion",
-    name: "Second Opinion",
-    category: "Healthcare AI / Startup",
-    tools: "Python, GenAI, LLM Pipelines, RAG, NLP",
-    image: `${import.meta.env.BASE_URL}images/projects/second-opinion.svg`,
-    github: "https://github.com/Prattkk/second-opinion-healthcare-ai",
-    tags: ["Top 8 — Big Ten Venture Competition", "Python", "GenAI", "LLM Pipelines", "RAG", "NLP"],
-    businessProblem:
-      "53 million Americans manage complex health administration across multiple providers. Fragmented medical records — scanned PDFs, discharge summaries, prescription photos — make it impossible for patients to walk into appointments prepared.",
-    whatIDid: [
-      "Co-founded Second Opinion with Suyash Sawant for the COZAD New Venture Competition 2026 at UIUC",
-      "Built an LLM-powered clinical document summarization platform converting fragmented medical records into structured clinical summaries, reducing chart review time by 40%",
-      "Conducted 10+ physician discovery interviews to validate clinical need and refine output format",
-      "Researched HIPAA compliance and regulatory positioning (HITECH, 21st Century Cures Act, HTI-1)",
-      "Performed competitive analysis against MyChart, Mere Medical, and Apple Health — identified key gaps in speed, cost, and accessibility",
-      "Placed Top 8 at a Big Ten venture competition",
-    ],
-    toolsAndTech:
-      "Large Language Models (LLM) · RAG Pipelines · OCR · Natural Language Processing · Python · Generative AI · Healthcare Analytics · Regulatory Compliance · Venture Strategy",
-    keyInsights: [
-      "FHIR-only solutions exclude non-digital records — working with paper documents is the differentiator",
-      "Physician workflow integration is the #1 adoption barrier",
-      "Patient-controlled software operates outside HIPAA coverage requirements, reducing regulatory barriers",
-    ],
-    outcome:
-      "Top 8 finish at Big Ten Venture Competition 2026. Reduced chart review time by 40%. HIPAA, HITECH, and 21st Century Cures Act compliant architecture. Accepted into COZAD New Venture Competition at UIUC.",
   },
   {
     id: "short-alpha",
@@ -99,6 +118,33 @@ const projectData: ProjectDetail[] = [
       "77.9/100 Fidelity Score. Statistically significant predictive power for 3 of 5 tickers. Production-ready 4-agent architecture for real-time short squeeze detection.",
   },
   {
+    id: "hedge-fund-war-room",
+    name: "Hedge Fund War Room",
+    category: "Multi-Agent Investment Intelligence",
+    tools: "Python, NLP, NewsAPI, Multi-Agent Systems, Quantamental Research",
+    image: `${import.meta.env.BASE_URL}images/projects/hedge-fund-war-room.svg`,
+    github: "https://github.com/Prattkk/hedge-fund-war-room",
+    tags: ["Python", "NLP", "NewsAPI", "Multi-Agent Systems", "Quantamental Research"],
+    businessProblem:
+      "Institutional investment positioning is opaque to most analysts. Under high-volatility macro shocks, understanding how different hedge fund archetypes would reposition requires simulating divergent investment philosophies simultaneously.",
+    whatIDid: [
+      "Simulated 5 institutional hedge fund archetypes: Renaissance Technologies, Bridgewater, Millennium, Elliott, and Brevan Howard",
+      "Built a multi-agent system where each agent decodes 13F filings and generates positioning memos under a $120/bbl oil market shock",
+      "Identified crowded longs and divergent alpha signals across fund archetypes",
+      "Applied NLP and quantamental research methodology to synthesize market intelligence from public filings and news signals",
+      "Engineered composite signal scoring across fund positioning, sentiment, and macro shock exposure",
+    ],
+    toolsAndTech:
+      "Python · Multi-Agent Systems · NLP · NewsAPI · Quantamental Research · 13F Filing Analysis · Sentiment Analysis · Signal Generation · Financial Modeling",
+    keyInsights: [
+      "Divergent alpha signals emerge when fund archetypes with different philosophies face the same macro shock",
+      "Crowded long detection requires cross-fund position overlap analysis, not single-fund analysis",
+      "13F filings combined with real-time NLP produce actionable positioning intelligence",
+    ],
+    outcome:
+      "Multi-agent investment intelligence system simulating 5 institutional hedge fund archetypes. Identified crowded longs and divergent alpha signals under $120/bbl oil market shock scenario.",
+  },
+  {
     id: "urbanfleet",
     name: "UrbanFleet AWS Pipeline",
     category: "Data Engineering / Cloud",
@@ -126,58 +172,60 @@ const projectData: ProjectDetail[] = [
       "Production-ready 4-phase real-time fleet tracking architecture. End-to-end cloud-native pipeline from event ingestion to SQL analytics on S3 data lake.",
   },
   {
-    id: "project-nexus",
-    name: "Project Nexus",
-    category: "Business Strategy / Financial Modeling",
-    tools: "Go-to-Market Strategy, Financial Modeling, Supply Chain Analytics, Drone Fleet Analytics",
-    image: `${import.meta.env.BASE_URL}images/projects/project-nexus.svg`,
-    github: "https://github.com/Prattkk/project-nexus",
-    tags: ["🏆 1st Place — Gies Case Competition 2026", "Go-to-Market Strategy", "Financial Modeling", "Supply Chain", "Drone Fleet Analytics"],
+    id: "second-opinion",
+    name: "Second Opinion",
+    category: "Healthcare AI / Startup",
+    tools: "Python, GenAI, LLM Pipelines, RAG, NLP",
+    image: `${import.meta.env.BASE_URL}images/projects/second-opinion.svg`,
+    github: "https://github.com/Prattkk/second-opinion-healthcare-ai",
+    tags: ["Top 8: Big Ten Venture Competition", "Python", "GenAI", "LLM Pipelines", "RAG", "NLP"],
     businessProblem:
-      "Walmart needed a viable smart commerce go-to-market strategy for drone delivery in suburban markets — balancing CapEx constraints, regulatory hurdles, and customer adoption curves.",
+      "53 million Americans manage complex health administration across multiple providers. Fragmented medical records, scanned PDFs, discharge summaries, prescription photos, make it impossible for patients to walk into appointments prepared.",
     whatIDid: [
-      "Won 1st Place at Gies Interdisciplinary Case Competition 2026, competing against cross-functional graduate teams",
-      "Built a full go-to-market strategy for Walmart smart commerce with an 86-drone fleet handling 779 daily delivery orders",
-      "Constructed a complete financial model: $13.7M Year 1 revenue pool, $5.28M CapEx (Path B, 5% household penetration)",
-      "Led as CMO, CTO, COO, and CFO — covering market analysis, operations, finance, and risk",
-      "Modeled suburban delivery zones with FAA Part 107 compliance framework",
+      "Co-founded Second Opinion with Suyash Sawant for the COZAD New Venture Competition 2026 at UIUC",
+      "Built an LLM-powered clinical document summarization platform converting fragmented medical records into structured clinical summaries, reducing chart review time by 40%",
+      "Conducted 10+ physician discovery interviews to validate clinical need and refine output format",
+      "Researched HIPAA compliance and regulatory positioning (HITECH, 21st Century Cures Act, HTI-1)",
+      "Performed competitive analysis against MyChart, Mere Medical, and Apple Health, identified key gaps in speed, cost, and accessibility",
+      "Placed Top 8 at a Big Ten venture competition",
     ],
     toolsAndTech:
-      "Financial Modeling · Revenue Modeling · CapEx Analysis · Go-To-Market Strategy · Operations Planning · Market Research · Supply Chain Analytics · Risk Assessment · Executive Presentation",
+      "Large Language Models (LLM) · RAG Pipelines · OCR · Natural Language Processing · Python · Generative AI · Healthcare Analytics · Regulatory Compliance · Venture Strategy",
     keyInsights: [
-      "Path B (5% household penetration) delivers positive unit economics by Month 18",
-      "FAA regulatory compliance is the critical path constraint, not technology readiness",
-      "Digital-first customer acquisition outperforms traditional retail channel adoption",
+      "FHIR-only solutions exclude non-digital records: working with paper documents is the differentiator",
+      "Physician workflow integration is the #1 adoption barrier",
+      "Patient-controlled software operates outside HIPAA coverage requirements, reducing regulatory barriers",
     ],
     outcome:
-      "🥇 1st Place — Gies Interdisciplinary Case Competition, April 25 2026. Board-ready go-to-market strategy: 86-drone fleet, 779 daily orders, $13.7M Year 1 revenue, $5.28M CapEx.",
+      "Top 8 finish at Big Ten Venture Competition 2026. Reduced chart review time by 40%. HIPAA, HITECH, and 21st Century Cures Act compliant architecture. Accepted into COZAD New Venture Competition at UIUC.",
   },
   {
-    id: "hedge-fund-war-room",
-    name: "Hedge Fund War Room",
-    category: "Multi-Agent Investment Intelligence",
-    tools: "Python, NLP, NewsAPI, Multi-Agent Systems, Quantamental Research",
-    image: `${import.meta.env.BASE_URL}images/projects/hedge-fund-war-room.svg`,
-    github: "https://github.com/Prattkk/hedge-fund-war-room",
-    tags: ["Python", "NLP", "NewsAPI", "Multi-Agent Systems", "Quantamental Research"],
+    id: "wolters-kluwer",
+    name: "Wolters Kluwer AI Workflow",
+    category: "GenAI / Legal Tech",
+    tools: "NLP, RAG, LLM, Python, GenAI",
+    image: `${import.meta.env.BASE_URL}images/projects/wolters-kluwer.svg`,
+    github: "https://github.com/Prattkk/wolters-kluwer-answerconnect-ai",
+    prototype: "https://peaceful-valkyrie-7f0fbb.netlify.app/",
+    tags: ["GenAI", "RAG", "NLP", "Legal Tech", "LLM"],
     businessProblem:
-      "Institutional investment positioning is opaque to most analysts. Under high-volatility macro shocks, understanding how different hedge fund archetypes would reposition requires simulating divergent investment philosophies simultaneously.",
+      "Legal research professionals using Wolters Kluwer AnswerConnect spend excessive time manually retrieving and synthesizing case law. Keyword search returns too many irrelevant results.",
     whatIDid: [
-      "Simulated 5 institutional hedge fund archetypes: Renaissance Technologies, Bridgewater, Millennium, Elliott, and Brevan Howard",
-      "Built a multi-agent system where each agent decodes 13F filings and generates positioning memos under a $120/bbl oil market shock",
-      "Identified crowded longs and divergent alpha signals across fund archetypes",
-      "Applied NLP and quantamental research methodology to synthesize market intelligence from public filings and news signals",
-      "Engineered composite signal scoring across fund positioning, sentiment, and macro shock exposure",
+      "Built an AI-powered research and drafting workflow prototype for Wolters Kluwer CCH AnswerConnect",
+      "Implemented NLP and Retrieval-Augmented Generation (RAG) pipeline for intelligent legal document retrieval",
+      "Designed LLM-powered summarization layer converting raw case law into structured research briefs",
+      "Delivered client-facing recommendations combining technical depth with business strategy",
+      "Completed as MSBA client practicum in collaboration with Wolters Kluwer (Aug–Dec 2025)",
     ],
     toolsAndTech:
-      "Python · Multi-Agent Systems · NLP · NewsAPI · Quantamental Research · 13F Filing Analysis · Sentiment Analysis · Signal Generation · Financial Modeling",
+      "Natural Language Processing · Retrieval-Augmented Generation (RAG) · Large Language Models · Python · GenAI · Legal Tech · Prompt Engineering",
     keyInsights: [
-      "Divergent alpha signals emerge when fund archetypes with different philosophies face the same macro shock",
-      "Crowded long detection requires cross-fund position overlap analysis, not single-fund analysis",
-      "13F filings combined with real-time NLP produce actionable positioning intelligence",
+      "RAG dramatically outperforms keyword search for legal document relevance",
+      "Structured output formatting is critical for attorney workflow integration",
+      "Chunking strategy (paragraph vs sentence level) significantly impacts retrieval quality",
     ],
     outcome:
-      "Multi-agent investment intelligence system simulating 5 institutional hedge fund archetypes. Identified crowded longs and divergent alpha signals under $120/bbl oil market shock scenario.",
+      "Delivered production-ready AI workflow prototype to Wolters Kluwer. Demonstrated measurable improvement in research retrieval relevance over baseline keyword search.",
   },
   {
     id: "spotify-barcelona",
@@ -210,85 +258,31 @@ const projectData: ProjectDetail[] = [
       "Published on Medium. Delivered 5 actionable brand insights. Demonstrated RoBERTa outperforms VADER by ~18% on domain-specific sports/brand sentiment classification.",
   },
   {
-    id: "yelp-analytics",
-    name: "Yelp Restaurant Location Analytics",
-    category: "Business Analytics / SQL",
-    tools: "SQL, Azure SQL, Python, Marimo, Geospatial Analysis",
-    image: `${import.meta.env.BASE_URL}images/projects/yelp-analytics.svg`,
-    github: "https://github.com/Prattkk/yelp-azure-sql-restaurant-analytics",
-    tags: ["SQL", "Azure SQL", "Python", "Geospatial Analysis", "Market Research"],
+    id: "project-nexus",
+    name: "Project Nexus",
+    category: "Business Strategy / Financial Modeling",
+    tools: "Go-to-Market Strategy, Financial Modeling, Supply Chain Analytics, Drone Fleet Analytics",
+    image: `${import.meta.env.BASE_URL}images/projects/project-nexus.svg`,
+    github: "https://github.com/Prattkk/project-nexus",
+    tags: ["🏆 1st Place: Gies Case Competition 2026", "Go-to-Market Strategy", "Financial Modeling", "Supply Chain", "Drone Fleet Analytics"],
     businessProblem:
-      "Restaurant entrepreneurs lack data-driven tools to identify optimal locations. Gut-feel site selection leads to high failure rates in competitive urban markets.",
+      "Walmart needed a viable smart commerce go-to-market strategy for drone delivery in suburban markets, balancing CapEx constraints, regulatory hurdles, and customer adoption curves.",
     whatIDid: [
-      "Built an end-to-end analytics pipeline transforming 150K+ Yelp JSON records into a normalized Azure SQL relational database",
-      "Designed database schemas with primary and foreign keys to ensure data integrity and scalable querying",
-      "Developed decision-driven SQL queries analyzing restaurant density, customer demand, and competitive saturation",
-      "Built interactive Python-only Marimo app for visual exploration of location insights",
-      "Identified high-demand, low-competition zones to support data-backed restaurant concept strategy",
+      "Won 1st Place at Gies Interdisciplinary Case Competition 2026, competing against cross-functional graduate teams",
+      "Built a full go-to-market strategy for Walmart smart commerce with an 86-drone fleet handling 779 daily delivery orders",
+      "Constructed a complete financial model: $13.7M Year 1 revenue pool, $5.28M CapEx (Path B, 5% household penetration)",
+      "Led as CMO, CTO, COO, and CFO, covering market analysis, operations, finance, and risk",
+      "Modeled suburban delivery zones with FAA Part 107 compliance framework",
     ],
     toolsAndTech:
-      "SQL · Azure SQL Database · Python · Marimo · Geospatial Analysis · Market Research · Database Design · ETL · Data Modeling",
+      "Financial Modeling · Revenue Modeling · CapEx Analysis · Go-To-Market Strategy · Operations Planning · Market Research · Supply Chain Analytics · Risk Assessment · Executive Presentation",
     keyInsights: [
-      "High ratings alone don't predict success — location density and category saturation matter more",
-      "Marimo enables Python-only interactive apps without JavaScript or frontend frameworks",
-      "Azure SQL partitioning reduced query time on 150K+ records by over 40%",
+      "Path B (5% household penetration) delivers positive unit economics by Month 18",
+      "FAA regulatory compliance is the critical path constraint, not technology readiness",
+      "Digital-first customer acquisition outperforms traditional retail channel adoption",
     ],
     outcome:
-      "End-to-end analytics pipeline processing 150K+ records. Identified top 5 high-opportunity restaurant location zones with supporting data framework.",
-  },
-  {
-    id: "wolters-kluwer",
-    name: "Wolters Kluwer AI Workflow",
-    category: "GenAI / Legal Tech",
-    tools: "NLP, RAG, LLM, Python, GenAI",
-    image: `${import.meta.env.BASE_URL}images/projects/wolters-kluwer.svg`,
-    github: "https://github.com/Prattkk/wolters-kluwer-answerconnect-ai",
-    prototype: "https://peaceful-valkyrie-7f0fbb.netlify.app/",
-    tags: ["GenAI", "RAG", "NLP", "Legal Tech", "LLM"],
-    businessProblem:
-      "Legal research professionals using Wolters Kluwer AnswerConnect spend excessive time manually retrieving and synthesizing case law. Keyword search returns too many irrelevant results.",
-    whatIDid: [
-      "Built an AI-powered research and drafting workflow prototype for Wolters Kluwer CCH AnswerConnect",
-      "Implemented NLP and Retrieval-Augmented Generation (RAG) pipeline for intelligent legal document retrieval",
-      "Designed LLM-powered summarization layer converting raw case law into structured research briefs",
-      "Delivered client-facing recommendations combining technical depth with business strategy",
-      "Completed as MSBA client practicum in collaboration with Wolters Kluwer (Aug–Dec 2025)",
-    ],
-    toolsAndTech:
-      "Natural Language Processing · Retrieval-Augmented Generation (RAG) · Large Language Models · Python · GenAI · Legal Tech · Prompt Engineering",
-    keyInsights: [
-      "RAG dramatically outperforms keyword search for legal document relevance",
-      "Structured output formatting is critical for attorney workflow integration",
-      "Chunking strategy (paragraph vs sentence level) significantly impacts retrieval quality",
-    ],
-    outcome:
-      "Delivered production-ready AI workflow prototype to Wolters Kluwer. Demonstrated measurable improvement in research retrieval relevance over baseline keyword search.",
-  },
-  {
-    id: "football-transfer",
-    name: "European Football Transfer BI",
-    category: "Business Intelligence / ML",
-    tools: "Tableau, DAX, Machine Learning, Python, Data Visualization",
-    image: `${import.meta.env.BASE_URL}images/projects/football-transfer.svg`,
-    github: "https://github.com/Prattkk/European-Football-Transfer-BI",
-    tags: ["Tableau", "DAX", "Machine Learning", "Business Intelligence", "Sports Analytics"],
-    businessProblem:
-      "Football clubs and agents lack data-driven tools to assess fair market value for player transfers. Decisions worth tens of millions are made on intuition and incomplete market data.",
-    whatIDid: [
-      "Built an end-to-end BI solution analyzing European football transfer patterns across top leagues",
-      "Applied machine learning to predict transfer fees based on player attributes, league dynamics, and historical market trends",
-      "Built interactive Tableau dashboards for league-level spending analysis and player valuation modeling",
-      "Combined statistical analysis with domain storytelling to make complex transfer economics accessible",
-    ],
-    toolsAndTech:
-      "Tableau · DAX (Data Analysis Expressions) · Machine Learning · Python · Predictive Modeling · Data Visualization · Business Intelligence · Statistical Analysis · Sports Analytics",
-    keyInsights: [
-      "Age and league of origin are stronger transfer fee predictors than current season performance",
-      "Premier League clubs pay a consistent 30-40% premium over Bundesliga for equivalent players",
-      "Tableau story points outperform static dashboards for executive transfer market briefings",
-    ],
-    outcome:
-      "End-to-end BI solution covering transfer market analytics across top 5 European leagues. ML model predicting transfer fees with interpretable feature importance.",
+      "🥇 1st Place: Gies Interdisciplinary Case Competition, April 25 2026. Board-ready go-to-market strategy: 86-drone fleet, 779 daily orders, $13.7M Year 1 revenue, $5.28M CapEx.",
   },
 ];
 

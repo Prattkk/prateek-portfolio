@@ -6,16 +6,17 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          AI Engineer with 3+ years of experience building GenAI systems, LLM
-          pipelines, agentic AI workflows, and full-stack AI integrations at
-          enterprise scale. Deployed a 6-agent Microsoft Copilot Studio system
-          (Magelli Scout) that autonomously scores consulting prospects and
-          delivers weekly intelligence briefs via Power Automate. Built a GenAI
-          advisory platform at Wolters Kluwer reducing turnaround by 25% across
-          500+ accounts, and a full-stack SAP automation system at Bosch
-          processing 44,000+ customer records. MSBA from Gies, UIUC (GPA 3.96,
-          STEM OPT). 2x competition winner. Open to AI Engineer, Generative AI
-          Engineer, and AI Analyst roles across the US.
+          AI Engineer with 3+ years of experience building agentic AI systems,
+          LLM-powered data products, and financial data pipelines. Founding
+          engineer on an agent-native investment research platform at Acephale
+          Trading, a principal investment firm in Chicago, building LLM-based
+          document extraction and automated research workflows. First author of
+          PACT, a study of multi-agent LLM trading coordination under review at
+          PAKDD 2027. Previously built a RAG advisory system at Wolters Kluwer
+          that cut advisory turnaround by 25% across 500+ client accounts, and
+          RAG semantic search at Upsleek Apparels that improved retrieval
+          precision by 32%. MS in Business Analytics from Gies, UIUC (GPA 3.96).
+          2x 1st Place at Gies competitions.
         </p>
       </div>
     </div>

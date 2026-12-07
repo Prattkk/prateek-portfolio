@@ -71,7 +71,7 @@ const Work = () => {
               >
                 <div className="work-info">
                   <div className="work-title">
-                    <h3>0{index + 1}</h3>
+                    <h3>{String(index + 1).padStart(2, "0")}</h3>
                     <div>
                       <h4>{project.name}</h4>
                       <p>{project.category}</p>
