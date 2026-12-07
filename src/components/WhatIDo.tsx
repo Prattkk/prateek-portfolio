@@ -91,26 +91,18 @@ const WhatIDo = () => {
               <h3>AI</h3>
               <h4>GenAI · LLM · Agentic Systems</h4>
               <p>
-                Building production GenAI systems — multi-agent orchestration,
-                RAG pipelines, LLM integrations, prompt engineering, and
-                agentic workflows from prototype to enterprise deployment.
+                Building production AI systems: multi-agent orchestration, RAG
+                pipelines, LLM integrations, evaluation harnesses, and agentic
+                workflows from prototype to deployment.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">GenAI</div>
-                <div className="what-tags">LLM Integration</div>
-                <div className="what-tags">RAG Pipelines</div>
-                <div className="what-tags">Prompt Engineering</div>
-                <div className="what-tags">Multi-Agent Orchestration</div>
                 <div className="what-tags">Agentic AI</div>
-                <div className="what-tags">Copilot Studio</div>
-                <div className="what-tags">Power Automate</div>
-                <div className="what-tags">LangChain</div>
-                <div className="what-tags">OpenAI API</div>
-                <div className="what-tags">NLP</div>
-                <div className="what-tags">Sentiment Analysis</div>
-                <div className="what-tags">Vector Search</div>
-                <div className="what-tags">Embeddings</div>
+                <div className="what-tags">Multi-Agent Systems</div>
+                <div className="what-tags">RAG Pipelines</div>
+                <div className="what-tags">LLM Evaluation</div>
+                <div className="what-tags">MCP</div>
+                <div className="what-tags">Claude API</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -137,24 +129,18 @@ const WhatIDo = () => {
               <h3>BUILD</h3>
               <h4>Engineering · Cloud · Analytics</h4>
               <p>
-                Full-stack engineering and cloud data infrastructure —
-                Python, React, FastAPI, AWS pipelines, Azure SQL, ETL,
-                Power BI, Tableau, and statistical modeling at scale.
+                Full-stack engineering and data infrastructure: Python, FastAPI,
+                React, financial data pipelines, and cloud pipelines on AWS and
+                Azure.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Python (FastAPI, Scikit-Learn)</div>
+                <div className="what-tags">Python (FastAPI, Pandas, Polars)</div>
                 <div className="what-tags">React + TypeScript</div>
-                <div className="what-tags">SQL (PostgreSQL, Azure SQL)</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">ETL Pipelines</div>
-                <div className="what-tags">AWS (Kinesis, Lambda, S3, Glue)</div>
-                <div className="what-tags">Azure</div>
-                <div className="what-tags">Power BI (DAX)</div>
-                <div className="what-tags">Tableau</div>
-                <div className="what-tags">A/B Testing</div>
-                <div className="what-tags">Statistical Modeling</div>
-                <div className="what-tags">Collibra</div>
+                <div className="what-tags">DuckDB</div>
+                <div className="what-tags">Dagster</div>
+                <div className="what-tags">SQL (PostgreSQL, SQLite)</div>
+                <div className="what-tags">dbt</div>
               </div>
               <div className="what-arrow"></div>
             </div>
