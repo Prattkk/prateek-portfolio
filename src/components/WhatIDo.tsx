@@ -99,10 +99,16 @@ const WhatIDo = () => {
               <div className="what-content-flex">
                 <div className="what-tags">Agentic AI</div>
                 <div className="what-tags">Multi-Agent Systems</div>
+                <div className="what-tags">LangChain</div>
+                <div className="what-tags">LangGraph</div>
                 <div className="what-tags">RAG Pipelines</div>
+                <div className="what-tags">Vector Search</div>
+                <div className="what-tags">Embeddings</div>
                 <div className="what-tags">LLM Evaluation</div>
                 <div className="what-tags">MCP</div>
                 <div className="what-tags">Claude API</div>
+                <div className="what-tags">OpenAI API</div>
+                <div className="what-tags">Prompt Engineering</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -137,10 +143,15 @@ const WhatIDo = () => {
               <div className="what-content-flex">
                 <div className="what-tags">Python (FastAPI, Pandas, Polars)</div>
                 <div className="what-tags">React + TypeScript</div>
+                <div className="what-tags">SQL (PostgreSQL, SQLite)</div>
                 <div className="what-tags">DuckDB</div>
                 <div className="what-tags">Dagster</div>
-                <div className="what-tags">SQL (PostgreSQL, SQLite)</div>
                 <div className="what-tags">dbt</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">AWS (Kinesis, Lambda, S3, Glue)</div>
+                <div className="what-tags">Azure</div>
+                <div className="what-tags">Power BI</div>
+                <div className="what-tags">Tableau</div>
               </div>
               <div className="what-arrow"></div>
             </div>
